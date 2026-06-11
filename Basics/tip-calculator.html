@@ -1,0 +1,40 @@
+<script>
+    function calculate() {
+        /*
+         * YOUR TASK: Finish this function so the calculator works!
+         *
+         * When the "Calculate" button is clicked, this function runs.
+         * Your job is to read the two inputs, do the math, and show the total.
+         *
+         * STEP 1 — Read the values the user typed in.
+         *   - Use document.getElementById("amount").value to grab what's in the
+         *     Bill Amount box, and document.getElementById("tip").value for the Tip %.
+         *   - Those values come back as TEXT (a string like "20"), not numbers.
+         *     Wrap them in parseFloat(...) to turn them into real numbers you can
+         *     do math with. Example:
+         *         const amount = parseFloat(document.getElementById("amount").value);
+         *
+         * STEP 2 — Do the math (use your variables and operators).
+         *   - The tip is a percent, so divide it by 100 first (tip / 100).
+         *   - Multiply the bill amount by that to get the tip amount.
+         *   - Add the tip amount to the bill amount to get the total.
+         *
+         * STEP 3 — Show the answer on the page.
+         *   - Grab the result element: document.getElementById("total")
+         *   - Set its text with .innerText, for example:
+         *         document.getElementById("total").innerText = "Total: $" + total;
+         *
+         * BONUS: try total.toFixed(2) so the result always shows two decimals.
+         */
+    }
+</script>
+
+<html>
+    <h1>Tip Calculator</h1>
+    <h4>Bill Amount</h4>
+    <input type="number" id="amount"/>
+    <h4>Tip %</h4>
+    <input type="number" id="tip"/>
+    <button onclick="calculate()">Calculate</button>
+    <h2 id="total">Total: $0.00</h2>
+</html>

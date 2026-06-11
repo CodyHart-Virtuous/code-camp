@@ -1,0 +1,24 @@
+<script>
+    function calculate() {
+        const amount = parseFloat(document.getElementById("amount").value);
+        const tip = parseFloat(document.getElementById("tip").value);
+
+        const tipAmount = amount * (tip / 100);
+
+        const total = amount + tipAmount;
+
+        const totalEl = document.getElementById("total");
+
+        totalEl.innerText = `Total $${total}`;
+    }
+</script>
+
+<html>
+    <h1>Tip Calculator</h1>
+    <h4>Bill Amount</h4>
+    <input type="number" id="amount"/>
+    <h4>Tip %</h4>
+    <input type="number" id="tip"/>
+    <button onclick="calculate()">Calculate</button>
+    <h2 id="total">Total: $0.00</h2>
+</html>
