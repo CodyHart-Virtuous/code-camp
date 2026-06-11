@@ -1,0 +1,33 @@
+<script>
+    function calculate() {
+        var amount = document.getElementById("amount").value;
+        var tip = parseFloat(document.getElementById("tip").value);
+
+        var tipAmount = amount * (tip / 10);
+
+        var total = amount + tipAmount;
+
+        var message = "";
+        if (tip == 0) {
+            message = "No Tip?!. You're a terrible person....";
+        } else if (tip > 20) {
+            message = "Very generous!";
+        }
+
+        var totalEl = document.getElementById("total");
+        totalEl.innerText = "Total $" + total;
+
+        document.getElementById("message").innerText = message;
+    }
+</script>
+
+<html>
+    <h1>Tip Calculator</h1>
+    <h4>Bill Amount</h4>
+    <input type="number" id="amount"/>
+    <h4>Tip %</h4>
+    <input type="number" id="tip"/>
+    <button onclick="calculate()">Calculate</button>
+    <h2 id="total">Total: $0.00</h2>
+    <p id="message"></p>
+</html>
