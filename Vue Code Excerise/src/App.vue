@@ -138,16 +138,6 @@ onMounted(loadPeople)
                         @edit="openEditor"
                         @favorite="toggleFavorite"
 
-           All together it looks like:
-
-             <PersonCard
-               v-for="person in filteredPeople"
-               :key="person.id"
-               :person="person"
-               @edit="openEditor"
-               @favorite="toggleFavorite"
-             />
-
            Delete this comment block and add the <PersonCard> here.
            ================================================================ -->
     </div>
