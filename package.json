@@ -1,0 +1,25 @@
+{
+  "name": "code-camp-team-directory",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Week 3 in-class exercise — a typed Vue team directory backed by a small Node API. Everything lives in the \"Vue Code Excerise\" folder; only this package.json and node_modules stay at the top level.",
+  "scripts": {
+    "start": "concurrently -k -n SERVER,CLIENT -c blue,green \"npm:server\" \"npm:client\"",
+    "server": "node \"Vue Code Excerise/server/server.js\"",
+    "client": "vite --config \"Vue Code Excerise/vite.config.ts\"",
+    "typecheck": "vue-tsc --noEmit -p \"Vue Code Excerise/tsconfig.json\"",
+    "build": "vue-tsc --noEmit -p \"Vue Code Excerise/tsconfig.json\" && vite build --config \"Vue Code Excerise/vite.config.ts\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue-tsc": "^2.1.10"
+  }
+}

@@ -10,6 +10,11 @@ A learning repository for employees to develop coding skills through hands-on ex
 
 Browse the exercises by folder. Each exercise will include instructions and starter code to work from. Complete the exercises at your own pace and feel free to experiment.
 
+## Exercises
+
+- **[Basics/](Basics/)** — plain JavaScript warm-ups (e.g. the tip calculator).
+- **[Vue Code Excerise/](Vue%20Code%20Excerise/)** — Week 3: a typed Vue + Node "Team Directory." Build a grid of person cards in class, fix a broken editor for homework. See its [README](Vue%20Code%20Excerise/README.md) to get started (`npm install` then `npm start`).
+
 ## Contributing
 
 New exercises will be added regularly. If you have suggestions for topics or improvements, open an issue or submit a pull request.

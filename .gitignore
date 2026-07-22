@@ -1,0 +1,13 @@
+# Dependencies (installed with `npm install`)
+node_modules/
+
+# Vite build output + cache
+dist/
+.vite/
+*.local
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

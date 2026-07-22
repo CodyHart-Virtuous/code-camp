@@ -1,0 +1,62 @@
+/*
+ * Global styles + design tokens.
+ *
+ * You don't need to touch this file. It sets up the colors, spacing, and fonts
+ * so the app looks finished from the first minute — that way class time goes to
+ * Vue and TypeScript, not CSS.
+ *
+ * The CSS variables in :root are "design tokens" — named values you reuse
+ * everywhere instead of hardcoding a hex code in twelve places.
+ */
+
+:root {
+  --bg: #0f1115;
+  --surface: #191c24;
+  --surface-2: #21252f;
+  --border: #2c313c;
+  --text: #e8eaf0;
+  --text-dim: #9aa2b1;
+  --accent: #6d8bff;
+  --accent-soft: #2a3358;
+  --green: #46c98b;
+  --green-soft: #12352a;
+  --gray: #7a828f;
+  --gray-soft: #262a33;
+  --gold: #f2c14e;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --font: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
