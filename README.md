@@ -14,6 +14,7 @@ Browse the exercises by folder. Each exercise will include instructions and star
 
 - **[Basics/](Basics/)** — plain JavaScript warm-ups (e.g. the tip calculator).
 - **[Vue Code Excerise/](Vue%20Code%20Excerise/)** — Week 3: a typed Vue + Node "Team Directory." Build a grid of person cards in class, fix a broken editor for homework. See its [README](Vue%20Code%20Excerise/README.md) to get started (`npm install` then `npm start`).
+- **[Data Explorer Exercise/](Data%20Explorer%20Exercise/)** — build one real CRM chart from a screenshot, backed by a mock Data Explorer API and the real chart/design-system components. See its [README](Data%20Explorer%20Exercise/README.md) to get started (`npm install` then `npm start`).
 
 ## Contributing
 

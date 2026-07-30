@@ -1,0 +1,32 @@
+{
+  "name": "data-explorer-exercise",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Data Explorer Code Camp exercise — a mock Data Explorer API plus ported chart primitives from the real CRM, so each student can build one production chart from scratch.",
+  "scripts": {
+    "start": "concurrently -k -n SERVER,CLIENT -c blue,green \"npm:server\" \"npm:client\"",
+    "server": "node server/server.js",
+    "client": "vite",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "vue-tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@remixicon/vue": "4.6.0",
+    "@virtuous/generosity-design-system": "file:./vendor/virtuous-generosity-design-system-3.5.15.tgz",
+    "@vueuse/core": "^12.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "highcharts": "^11.4.8",
+    "highcharts-vue": "^2.0.1",
+    "vue": "^3.5.29",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "concurrently": "^9.1.0",
+    "sass": "^1.77.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue-tsc": "^2.1.10"
+  }
+}
